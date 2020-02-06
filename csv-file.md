@@ -1,4 +1,4 @@
-#
+### 
 # line started with "#" will be ignored
 # Excel escape symbol is "\"
 # KNX address will be like this: 0\/0\/1 mean: 0/0/1
