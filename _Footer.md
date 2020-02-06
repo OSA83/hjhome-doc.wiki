@@ -1,0 +1,1 @@
+![](https://yandex.ru/maps/54/yekaterinburg/?ll=60.563861%2C56.796361&mode=routes&rtext=&rtt=auto&z=13)
